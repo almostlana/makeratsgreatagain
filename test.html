@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rat Test</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="img/rat-favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <script defer src="js/site.js"></script>
+    <script defer src="js/game.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="index.html" class="logo-link" aria-label="Go to homepage">
+        <img src="img/rat-logo.png" alt="Pink rat logo" class="logo" />
+      </a>
+
+      <button class="menu-button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu-page">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="desktop-nav" aria-label="Desktop navigation">
+        <a href="index.html">Home</a>
+        <a href="test.html" class="active">Test</a>
+        <a href="archive.html">Archive</a>
+      </nav>
+    </header>
+
+    <nav class="mobile-menu-page" id="mobile-menu-page" aria-label="Mobile navigation" hidden>
+      <div class="mobile-menu-inner">
+        <a href="index.html">Home</a>
+        <a href="test.html">Test</a>
+        <a href="archive.html">Archive</a>
+      </div>
+
+      <div class="mobile-menu-footer">
+        <a href="#">ABOUT</a>
+        <a href="#">CREDITS</a>
+        <a href="#">CONTACT</a>
+      </div>
+    </nav>
+
+    <main class="page page-test">
+      <section class="quiz-shell">
+        <h1><img src="img/rats.png" alt="Rat" class="hero-word-image" /> TEST</h1>
+
+        <div class="quiz-meta">
+          <div class="progress-row">
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <span id="question-counter">1 / 10</span>
+          </div>
+
+          <p class="score-text">Score <span id="score">0</span> / 10</p>
+        </div>
+
+        <section class="question-card" id="question-card">
+          <h2 id="question-text">Loading question...</h2>
+
+          <div class="answer-buttons">
+            <button class="answer-btn answer-true" id="true-btn" type="button">True</button>
+            <button class="answer-btn answer-false" id="false-btn" type="button">False</button>
+          </div>
+
+          <div class="feedback-area" id="feedback-area" aria-live="polite"></div>
+
+          <button class="next-btn" id="next-btn" type="button" hidden>Next →</button>
+        </section>
+      </section>
+
+      <section class="result-modal hidden" id="result-modal" aria-labelledby="result-title" aria-modal="true" role="dialog">
+        <div class="result-box">
+          <h2 id="result-title">Quiz complete</h2>
+          <p class="result-score" id="result-score">You scored 0 out of 10</p>
+          <p class="result-message" id="result-message"></p>
+
+          <div class="result-actions">
+            <button class="btn btn-primary" id="restart-btn" type="button">Retake test</button>
+            <a href="archive.html" class="btn btn-secondary">Go to archive</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a href="#">ABOUT</a>
+      <a href="#">CREDITS</a>
+      <a href="#">CONTACT</a>
+    </footer>
+  </body>
+</html>
